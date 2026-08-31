@@ -1,0 +1,2344 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>CUSTOMIZED — Custom Painted Pants</title>
+
+    <meta
+        name="description"
+        content="CUSTOMIZED creates unique hand-painted pants made from your ideas. Send your reference and get a custom quotation."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+
+        /* =========================================
+           RESET
+        ========================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: #f7fbff;
+            color: #17212b;
+            line-height: 1.6;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font-family: inherit;
+        }
+
+
+        /* =========================================
+           COLORS
+        ========================================= */
+
+        :root {
+            --blue: #a9d8f5;
+            --blue-dark: #5b9dcc;
+            --blue-light: #eaf7ff;
+            --background: #f7fbff;
+            --dark: #17212b;
+            --gray: #64727e;
+            --white: #ffffff;
+        }
+
+
+        /* =========================================
+           NAVBAR
+        ========================================= */
+
+        header {
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            z-index: 1000;
+
+            background:
+                rgba(247, 251, 255, 0.90);
+
+            backdrop-filter: blur(18px);
+
+            border-bottom:
+                1px solid
+                rgba(23, 33, 43, 0.08);
+        }
+
+
+        nav {
+            max-width: 1250px;
+
+            height: 78px;
+
+            margin: auto;
+
+            padding:
+                0 30px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+        }
+
+
+        .logo {
+            font-size: 25px;
+
+            font-weight: 700;
+
+            letter-spacing: -1.5px;
+        }
+
+
+        .nav-links {
+            display: flex;
+
+            align-items: center;
+
+            gap: 30px;
+
+            list-style: none;
+        }
+
+
+        .nav-links a {
+            font-size: 14px;
+
+            font-weight: 500;
+
+            transition: 0.3s;
+        }
+
+
+        .nav-links a:hover {
+            color: var(--blue-dark);
+        }
+
+
+        .nav-cta {
+            padding:
+                12px 20px;
+
+            border-radius: 30px;
+
+            background: var(--blue);
+
+            font-weight: 600 !important;
+
+            transition: 0.3s;
+        }
+
+
+        .nav-cta:hover {
+            background: #91c9eb;
+
+            color: var(--dark) !important;
+
+            transform:
+                translateY(-2px);
+        }
+
+
+        /* =========================================
+           HERO
+        ========================================= */
+
+        .hero {
+            min-height: 100vh;
+
+            padding:
+                150px 30px 90px;
+
+            display: flex;
+
+            align-items: center;
+
+            background:
+
+                radial-gradient(
+                    circle at 85% 20%,
+                    #ccecff,
+                    transparent 32%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #f7fbff,
+                    #dff2ff
+                );
+        }
+
+
+        .hero-container {
+            max-width: 1250px;
+
+            width: 100%;
+
+            margin: auto;
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 70px;
+
+            align-items: center;
+        }
+
+
+        .hero-tag {
+            display: inline-block;
+
+            padding:
+                5px 7px;
+
+            background:
+                rgba(255,255,255,0.75);
+
+            border:
+                1px solid
+                rgba(23,33,43,0.08);
+
+            border-radius: 30px;
+
+            font-size: 8px;
+
+            font-weight: 600;
+
+            letter-spacing: 1px;
+
+            text-transform: uppercase;
+
+            margin-bottom: 22px;
+        }
+
+
+        .hero h1 {
+            font-family:
+                "Playfair Display",
+                serif;
+
+            font-size:
+                clamp(49px,5vw, 87px);
+
+            line-height:
+                0.94;
+
+            letter-spacing:
+                -4px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .hero h1 span {
+            color:
+                var(--blue-dark);
+        }
+
+
+        .hero-text {
+            max-width: 540px;
+
+            color:
+                #52616d;
+
+            font-size: 18px;
+
+            margin-bottom: 35px;
+        }
+
+
+        .hero-buttons {
+            display: flex;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+        }
+
+
+        .button-primary {
+            display: inline-block;
+
+            padding:
+                15px 26px;
+
+            background:
+                var(--dark);
+
+            color:
+                white;
+
+            border-radius: 35px;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+
+        .button-primary:hover {
+            transform:
+                translateY(-3px);
+
+            box-shadow:
+                0 12px 25px
+                rgba(23,33,43,0.18);
+        }
+
+
+        .button-secondary {
+            display: inline-block;
+
+            padding:
+                15px 26px;
+
+            border:
+                1px solid
+                var(--dark);
+
+            border-radius: 35px;
+
+            font-weight: 600;
+
+            transition: 0.3s;
+        }
+
+
+        .button-secondary:hover {
+            background:
+                white;
+        }
+
+
+        /* =========================================
+           HERO IMAGE
+        ========================================= */
+
+        .hero-image {
+            height: 570px;
+
+            border-radius: 35px;
+
+            background:
+
+                linear-gradient(
+                    rgba(169,216,245,0.08),
+                    rgba(169,216,245,0.15)
+                ),
+
+                url(
+                    "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1200&q=85"
+                );
+
+            background-size:
+                cover;
+
+            background-position:
+                center;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .hero-card {
+            position: absolute;
+
+            left: 25px;
+
+            bottom: 25px;
+
+            padding:
+                18px 22px;
+
+            background:
+                rgba(255,255,255,0.92);
+
+            backdrop-filter:
+                blur(15px);
+
+            border-radius: 20px;
+
+            box-shadow:
+                0 15px 40px
+                rgba(0,0,0,0.10);
+        }
+
+
+        .hero-card strong {
+            display: block;
+
+            font-size: 16px;
+        }
+
+
+        .hero-card span {
+            color:
+                var(--gray);
+
+            font-size: 13px;
+        }
+
+
+        /* =========================================
+           GENERAL
+        ========================================= */
+
+        section {
+            padding:
+                110px 30px;
+        }
+
+
+        .container {
+            max-width: 1250px;
+
+            margin: auto;
+        }
+
+
+        .section-heading {
+            max-width: 680px;
+
+            margin-bottom: 55px;
+        }
+
+
+        .section-heading span {
+            color:
+                var(--blue-dark);
+
+            font-size: 13px;
+
+            font-weight: 700;
+
+            text-transform: uppercase;
+
+            letter-spacing: 2px;
+        }
+
+
+        .section-heading h2 {
+            font-family:
+                "Playfair Display",
+                serif;
+
+            font-size:
+                clamp(40px, 5vw, 64px);
+
+            line-height: 1;
+
+            letter-spacing:
+                -2px;
+
+            margin-top: 12px;
+        }
+
+
+        .section-heading p {
+            color:
+                var(--gray);
+
+            margin-top: 18px;
+
+            font-size: 16px;
+        }
+
+
+        /* =========================================
+           GALLERY
+        ========================================= */
+
+        .gallery {
+            background:
+                white;
+        }
+
+
+        .gallery-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.2fr 0.8fr;
+
+            gap: 20px;
+        }
+
+
+        .gallery-side {
+            display: grid;
+
+            gap: 20px;
+        }
+
+
+        .gallery-item {
+            min-height: 520px;
+
+            border-radius: 30px;
+
+            overflow: hidden;
+
+            position: relative;
+
+            background-size:
+                cover;
+
+            background-position:
+                center;
+        }
+
+
+        .gallery-item.small {
+            min-height: 250px;
+        }
+
+
+        .gallery-1 {
+            background-image:
+                url(
+                    "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=1200&q=85"
+                );
+        }
+
+
+        .gallery-2 {
+            background-image:
+                url(
+                    "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=1200&q=85"
+                );
+        }
+
+
+        .gallery-3 {
+            background-image:
+                url(
+                    "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85"
+                );
+        }
+
+
+        .gallery-label {
+            position: absolute;
+
+            left: 20px;
+
+            bottom: 20px;
+
+            padding:
+                10px 17px;
+
+            background:
+                rgba(255,255,255,0.92);
+
+            border-radius: 20px;
+
+            font-size: 13px;
+
+            font-weight: 600;
+        }
+
+
+        /* =========================================
+           BEFORE / AFTER
+        ========================================= */
+
+        .before-after {
+            margin-top: 20px;
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        .comparison {
+            background:
+                var(--blue-light);
+
+            padding:
+                25px;
+
+            border-radius: 25px;
+        }
+
+
+        .comparison h3 {
+            margin-bottom: 15px;
+
+            font-size: 18px;
+        }
+
+
+        .comparison-image {
+            height: 270px;
+
+            border-radius: 20px;
+
+            background-size:
+                cover;
+
+            background-position:
+                center;
+        }
+
+
+        .before {
+            background-image:
+                url(
+                    "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=85"
+                );
+        }
+
+
+        .after {
+            background-image:
+                url(
+                    "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=900&q=85"
+                );
+        }
+
+
+        /* =========================================
+           CUSTOM ORDER
+        ========================================= */
+
+        .custom-order {
+            background:
+                #dff2ff;
+        }
+
+
+        .order-grid {
+            display: grid;
+
+            grid-template-columns:
+                0.8fr 1.2fr;
+
+            gap: 60px;
+
+            align-items: start;
+        }
+
+
+        .order-info h2 {
+            font-family:
+                "Playfair Display",
+                serif;
+
+            font-size:
+                clamp(45px, 5vw, 68px);
+
+            line-height:
+                0.98;
+
+            margin-bottom: 25px;
+        }
+
+
+        .order-info p {
+            color:
+                #52616d;
+
+            font-size: 17px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .order-note {
+            padding:
+                20px;
+
+            background:
+                rgba(255,255,255,0.70);
+
+            border-radius:
+                18px;
+
+            color:
+                #52616d;
+
+            font-size: 14px;
+        }
+
+
+        /* FORM */
+
+        .order-form {
+            background:
+                white;
+
+            padding:
+                35px;
+
+            border-radius:
+                30px;
+
+            box-shadow:
+                0 20px 50px
+                rgba(50,100,130,0.08);
+        }
+
+
+        .form-group {
+            margin-bottom:
+                20px;
+        }
+
+
+        .form-group label {
+            display:
+                block;
+
+            font-size:
+                13px;
+
+            font-weight:
+                600;
+
+            margin-bottom:
+                8px;
+        }
+
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width:
+                100%;
+
+            padding:
+                14px 15px;
+
+            border:
+                1px solid #dce6ed;
+
+            border-radius:
+                12px;
+
+            outline:
+                none;
+
+            background:
+                #fbfdff;
+
+            font-size:
+                14px;
+
+            transition:
+                0.3s;
+        }
+
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color:
+                #8fc8e9;
+
+            box-shadow:
+                0 0 0 3px
+                rgba(169,216,245,0.25);
+        }
+
+
+        .form-group textarea {
+            min-height:
+                130px;
+
+            resize:
+                vertical;
+        }
+
+
+        .file-box {
+            padding:
+                25px;
+
+            text-align:
+                center;
+
+            border:
+                2px dashed
+                #b9d8e9;
+
+            background:
+                #f7fbff;
+
+            border-radius:
+                15px;
+        }
+
+
+        .file-box input {
+            border:
+                none;
+
+            background:
+                transparent;
+
+            padding:
+                5px;
+        }
+
+
+        .file-box p {
+            color:
+                var(--gray);
+
+            font-size:
+                13px;
+
+            margin-top:
+                8px;
+        }
+
+
+        .submit-button {
+            width:
+                100%;
+
+            padding:
+                16px;
+
+            border:
+                none;
+
+            border-radius:
+                30px;
+
+            background:
+                var(--dark);
+
+            color:
+                white;
+
+            font-size:
+                15px;
+
+            font-weight:
+                600;
+
+            cursor:
+                pointer;
+
+            transition:
+                0.3s;
+        }
+
+
+        .submit-button:hover {
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 10px 25px
+                rgba(23,33,43,0.18);
+        }
+
+
+        /* =========================================
+           HOW IT WORKS
+        ========================================= */
+
+        .process {
+            background:
+                white;
+        }
+
+
+        .process-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(5, 1fr);
+
+            gap:
+                15px;
+        }
+
+
+        .process-card {
+            padding:
+                30px;
+
+            border:
+                1px solid #dce6ed;
+
+            border-radius:
+                25px;
+
+            transition:
+                0.3s;
+        }
+
+
+        .process-card:hover {
+            transform:
+                translateY(-5px);
+
+            border-color:
+                var(--blue);
+        }
+
+
+        .process-number {
+            width:
+                45px;
+
+            height:
+                45px;
+
+            border-radius:
+                50%;
+
+            background:
+                var(--blue);
+
+            display:
+                flex;
+
+            align-items:
+                center;
+
+            justify-content:
+                center;
+
+            font-weight:
+                700;
+
+            margin-bottom:
+                30px;
+        }
+
+
+        .process-card h3 {
+            font-size:
+                18px;
+
+            margin-bottom:
+                10px;
+        }
+
+
+        .process-card p {
+            color:
+                var(--gray);
+
+            font-size:
+                14px;
+        }
+
+
+        /* =========================================
+           PRICING
+        ========================================= */
+
+        .pricing {
+            background:
+                var(--dark);
+
+            color:
+                white;
+
+            text-align:
+                center;
+        }
+
+
+        .pricing-container {
+            max-width:
+                800px;
+
+            margin:
+                auto;
+        }
+
+
+        .pricing .section-heading {
+            margin:
+                0 auto 35px;
+        }
+
+
+        .pricing .section-heading span {
+            color:
+                var(--blue);
+        }
+
+
+        .pricing .section-heading p {
+            color:
+                #c4d0d9;
+        }
+
+
+        .price-card {
+            padding:
+                35px;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.12);
+
+            border-radius:
+                25px;
+        }
+
+
+        .price-card h3 {
+            font-size:
+                24px;
+
+            margin-bottom:
+                12px;
+        }
+
+
+        .price-card p {
+            color:
+                #c4d0d9;
+
+            margin-bottom:
+                25px;
+        }
+
+
+        /* =========================================
+           CONTACT
+        ========================================= */
+
+        .contact {
+            background:
+                var(--blue);
+
+            text-align:
+                center;
+        }
+
+
+        .contact h2 {
+            font-family:
+                "Playfair Display",
+                serif;
+
+            font-size:
+                clamp(45px, 6vw, 72px);
+
+            line-height:
+                1;
+
+            margin-bottom:
+                20px;
+        }
+
+
+        .contact-text {
+            max-width:
+                550px;
+
+            margin:
+                auto auto 35px;
+
+            color:
+                #3f5666;
+        }
+
+
+        .contact-links {
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                15px;
+        }
+
+
+        .contact-link {
+            padding:
+                13px 21px;
+
+            background:
+                rgba(255,255,255,0.75);
+
+            border-radius:
+                30px;
+
+            font-weight:
+                600;
+
+            font-size:
+                14px;
+
+            transition:
+                0.3s;
+        }
+
+
+        .contact-link:hover {
+            background:
+                white;
+
+            transform:
+                translateY(-2px);
+        }
+
+
+        /* =========================================
+           FOOTER
+        ========================================= */
+
+        footer {
+            background:
+                #111920;
+
+            color:
+                white;
+
+            padding:
+                60px 30px 30px;
+        }
+
+
+        .footer-grid {
+            max-width:
+                1250px;
+
+            margin:
+                auto;
+
+            display:
+                grid;
+
+            grid-template-columns:
+                2fr 1fr 1fr;
+
+            gap:
+                50px;
+        }
+
+
+        .footer-logo {
+            font-size:
+                27px;
+
+            font-weight:
+                700;
+
+            margin-bottom:
+                15px;
+        }
+
+
+        .footer-description {
+            max-width:
+                350px;
+
+            color:
+                #9eabb5;
+        }
+
+
+        footer h4 {
+            margin-bottom:
+                18px;
+        }
+
+
+        footer a {
+            display:
+                block;
+
+            color:
+                #9eabb5;
+
+            margin-bottom:
+                10px;
+
+            font-size:
+                14px;
+
+            transition:
+                0.3s;
+        }
+
+
+        footer a:hover {
+            color:
+                white;
+        }
+
+
+        .copyright {
+            max-width:
+                1250px;
+
+            margin:
+                50px auto 0;
+
+            padding-top:
+                20px;
+
+            border-top:
+                1px solid #29343d;
+
+            color:
+                #71808c;
+
+            font-size:
+                13px;
+        }
+
+
+        /* =========================================
+           MOBILE
+        ========================================= */
+
+        @media (max-width: 1000px) {
+
+            .hero-container {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .hero-image {
+                height:
+                    500px;
+            }
+
+
+            .order-grid {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .gallery-grid {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .process-grid {
+                grid-template-columns:
+                    repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media (max-width: 700px) {
+
+            nav {
+                padding:
+                    0 20px;
+            }
+
+
+            .nav-links {
+                display:
+                    none;
+            }
+
+
+            .hero {
+                padding:
+                    120px 20px 70px;
+            }
+
+
+            section {
+                padding:
+                    70px 15px;
+            }
+
+
+            .hero h1 {
+                font-size:
+                    40px;
+
+                letter-spacing:
+                    -2px;
+            }
+
+
+            .hero-text {
+                font-size:
+                    15px;
+            }
+
+
+            .hero-image {
+                height:
+                    390px;
+
+                border-radius:
+                    25px;
+            }
+
+
+            .before-after {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .process-grid {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .order-form {
+                padding:
+                    25px;
+            }
+
+
+            .footer-grid {
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .contact h2 {
+                font-size:
+                    48px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     NAVIGATION
+========================================= -->
+
+<header>
+
+    <nav>
+
+        <a
+            href="#home"
+            class="logo"
+        >
+            CUSTOMIZED
+        </a>
+
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#gallery">
+                    Our Work
+                </a>
+            </li>
+
+            <li>
+                <a href="#order">
+                    Custom Order
+                </a>
+            </li>
+
+            <li>
+                <a href="#process">
+                    How It Works
+                </a>
+            </li>
+
+            <li>
+                <a href="#pricing">
+                    Pricing
+                </a>
+            </li>
+
+            <li>
+                <a
+                    href="#order"
+                    class="nav-cta"
+                >
+                    Customise My Pant
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =========================================
+     HOME / HERO
+========================================= -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-container">
+
+
+        <div>
+
+            <span class="hero-tag">
+                Custom Painted Fashion
+            </span>
+
+
+            <h1>
+
+                    Tailored by Design
+
+                <span>
+                    Painted by Hand
+                </span>
+
+            </h1>
+
+
+            <p class="hero-text">
+
+                Turn your everyday pants into
+                something completely unique.
+
+                Send us your reference,
+                share your idea,
+                and we'll bring it to life.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#order"
+                    class="button-primary"
+                >
+                    Customise My Pant →
+                </a>
+
+
+                <a
+                    href="#gallery"
+                    class="button-secondary"
+                >
+                    Explore Our Work
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-image">
+
+            <div class="hero-card">
+
+                <strong>
+                    Painted by hand.
+                </strong>
+
+                <span>
+                    Made completely for you.
+                </span>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     OUR WORK
+========================================= -->
+
+<section
+    class="gallery"
+    id="gallery"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span>
+                Our Work
+            </span>
+
+
+            <h2>
+                Art you can wear.
+            </h2>
+
+
+            <p>
+
+                Explore custom-painted pants,
+                artwork, details and transformations
+                created by CUSTOMIZED.
+
+            </p>
+
+        </div>
+
+
+        <div class="gallery-grid">
+
+
+            <div
+                class="gallery-item gallery-1"
+            >
+
+                <div class="gallery-label">
+                    Painted Pants
+                </div>
+
+            </div>
+
+
+            <div class="gallery-side">
+
+
+                <div
+                    class="gallery-item small gallery-2"
+                >
+
+                    <div class="gallery-label">
+                        Artwork
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="gallery-item small gallery-3"
+                >
+
+                    <div class="gallery-label">
+                        Close-up Details
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+        <!-- BEFORE AFTER -->
+
+        <div class="before-after">
+
+
+            <div class="comparison">
+
+                <h3>
+                    Before
+                </h3>
+
+                <div
+                    class="comparison-image before"
+                ></div>
+
+            </div>
+
+
+            <div class="comparison">
+
+                <h3>
+                    After
+                </h3>
+
+                <div
+                    class="comparison-image after"
+                ></div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     CUSTOM ORDER
+========================================= -->
+
+<section
+    class="custom-order"
+    id="order"
+>
+
+    <div class="container">
+
+
+        <div class="order-grid">
+
+
+            <!-- INFO -->
+
+            <div class="order-info">
+
+                <span class="hero-tag">
+                    Custom Order
+                </span>
+
+
+                <h2>
+                    Let's make
+                    your idea real.
+                </h2>
+
+
+                <p>
+
+                    Have a design you've been
+                    dreaming about?
+
+                    Send us your reference and
+                    tell us exactly what you want.
+
+                    We'll review it and get back
+                    to you with a quotation.
+
+                </p>
+
+
+                <div class="order-note">
+
+                    <strong>
+                        💡 Every design is different.
+                    </strong>
+
+                    <br><br>
+
+                    Pricing depends on the size,
+                    amount of detail and complexity
+                    of your design.
+
+                </div>
+
+            </div>
+
+
+
+           <!-- CUSTOM ORDER FORM -->
+
+<form
+    class="order-form"
+    id="customOrderForm"
+    enctype="multipart/form-data"
+>
+
+    <!-- NAME -->
+    <div class="form-group">
+
+        <label for="name">
+            Name
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+        >
+
+    </div>
+
+
+    <!-- WHATSAPP -->
+    <div class="form-group">
+
+        <label for="whatsapp">
+            WhatsApp Number
+        </label>
+
+        <input
+            type="tel"
+            id="whatsapp"
+            name="whatsapp"
+            placeholder="+91 XXXXX XXXXX"
+            required
+        >
+
+    </div>
+
+
+    <!-- PANT TYPE -->
+    <div class="form-group">
+
+        <label for="pantType">
+            Pant Type
+        </label>
+
+        <select
+            id="pantType"
+            name="pant_type"
+            required
+        >
+
+            <option value="">
+                Select pant type
+            </option>
+
+            <option value="Jeans">
+                Jeans
+            </option>
+
+            <option value="Cargo Pants">
+                Cargo Pants
+            </option>
+
+            <option value="Trousers">
+                Trousers
+            </option>
+
+            <option value="Shorts">
+                Shorts
+            </option>
+
+            <option value="Other">
+                Other
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <!-- DESIGN UPLOAD -->
+    <div class="form-group">
+
+        <label for="reference">
+            Design / Reference
+        </label>
+
+        <div class="file-box">
+
+            <input
+                type="file"
+                id="reference"
+                name="reference"
+                accept="image/*"
+            >
+
+            <p>
+                Upload your design,
+                reference or inspiration.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- DESCRIPTION -->
+    <div class="form-group">
+
+        <label for="description">
+            What would you like?
+        </label>
+
+        <textarea
+            id="description"
+            name="description"
+            placeholder="Describe the design you want..."
+            required
+        ></textarea>
+
+    </div>
+
+
+    <!-- DEADLINE -->
+    <div class="form-group">
+
+        <label for="deadline">
+            Preferred Deadline
+        </label>
+
+        <input
+            type="date"
+            id="deadline"
+            name="deadline"
+        >
+
+    </div>
+
+
+    <!-- SUBMIT -->
+    <button
+        type="submit"
+        class="submit-button"
+        id="submitButton"
+    >
+        Request a Quote →
+    </button>
+
+
+    <!-- MESSAGE -->
+    <p
+        id="formMessage"
+        style="margin-top:15px; display:none;"
+    ></p>
+
+</form>
+
+
+<!-- =========================================
+     HOW IT WORKS
+========================================= -->
+
+<section
+    class="process"
+    id="process"
+>
+
+    <div class="container">
+
+
+        <div class="section-heading">
+
+            <span>
+                How It Works
+            </span>
+
+
+            <h2>
+                From your idea
+                to your pants.
+            </h2>
+
+
+            <p>
+
+                Simple, personal and completely
+                customised for you.
+
+            </p>
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+            <!-- STEP 1 -->
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    01
+                </div>
+
+
+                <h3>
+                    Send Reference
+                </h3>
+
+
+                <p>
+                    Send us your design,
+                    inspiration or idea.
+                </p>
+
+            </div>
+
+
+            <!-- STEP 2 -->
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    02
+                </div>
+
+
+                <h3>
+                    Get Quotation
+                </h3>
+
+
+                <p>
+                    We'll review your design
+                    and provide a custom quote.
+                </p>
+
+            </div>
+
+
+            <!-- STEP 3 -->
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    03
+                </div>
+
+
+                <h3>
+                    Send Your Pant
+                </h3>
+
+
+                <p>
+                    Once confirmed,
+                    send us your pants.
+                </p>
+
+            </div>
+
+
+            <!-- STEP 4 -->
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    04
+                </div>
+
+
+                <h3>
+                    We Paint
+                </h3>
+
+
+                <p>
+                    Our artists hand-paint
+                    your custom design.
+                </p>
+
+            </div>
+
+
+            <!-- STEP 5 -->
+
+            <div class="process-card">
+
+                <div class="process-number">
+                    05
+                </div>
+
+
+                <h3>
+                    We Courier
+                </h3>
+
+
+                <p>
+                    Your finished pants are
+                    packed and couriered back.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     PRICING
+========================================= -->
+
+<section
+    class="pricing"
+    id="pricing"
+>
+
+    <div class="pricing-container">
+
+
+        <div class="section-heading">
+
+            <span>
+                Pricing
+            </span>
+
+
+            <h2>
+                Every piece
+                is different.
+            </h2>
+
+
+            <p>
+
+                We don't use fixed prices because
+                every custom design is unique.
+
+            </p>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Get a Custom Quote
+            </h3>
+
+
+            <p>
+
+                Price depends on the design
+                size and complexity.
+
+                Send your reference to get
+                a personalised quotation.
+
+            </p>
+
+
+            <a
+                href="#order"
+                class="button-primary"
+            >
+                Send Your Reference →
+            </a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     CONTACT
+========================================= -->
+
+<section
+    class="contact"
+    id="contact"
+>
+
+    <div class="container">
+
+
+        <h2>
+            Let's create something.
+        </h2>
+
+
+        <p class="contact-text">
+
+            Have a question or want to discuss
+            your custom design?
+
+            Get in touch with us.
+
+        </p>
+
+
+        <div class="contact-links">
+
+
+            <a
+                href="#"
+                class="contact-link"
+            >
+                Instagram
+            </a>
+
+
+            <a
+                href="#"
+                class="contact-link"
+            >
+                WhatsApp
+            </a>
+
+
+            <a
+                href="mailto:hello@customized.com"
+                class="contact-link"
+            >
+                Email
+            </a>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+
+        <div>
+
+            <div class="footer-logo">
+                CUSTOMIZED
+            </div>
+
+
+            <p class="footer-description">
+
+                Custom-painted pants
+                made from your ideas.
+
+                Your pants.
+                Your art.
+                Your CUSTOMIZED piece.
+
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Explore
+            </h4>
+
+
+            <a href="#home">
+                Home
+            </a>
+
+
+            <a href="#gallery">
+                Our Work
+            </a>
+
+
+            <a href="#order">
+                Custom Order
+            </a>
+
+
+            <a href="#process">
+                How It Works
+            </a>
+
+
+            <a href="#pricing">
+                Pricing
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h4>
+                Contact
+            </h4>
+
+
+            <a href="#">
+                Instagram
+            </a>
+
+
+            <a href="#">
+                WhatsApp
+            </a>
+
+
+            <a href="mailto:hello@customized.com">
+                Email
+            </a>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 CUSTOMIZED.
+        All rights reserved.
+
+    </div>
+
+</footer>
+
+<!-- =========================================
+     CUSTOMIZED → FASTAPI ORDER SUBMISSION
+========================================= -->
+<script>
+
+const customOrderForm = document.getElementById("customOrderForm");
+const submitButton = document.getElementById("submitButton");
+const formMessage = document.getElementById("formMessage");
+
+customOrderForm.addEventListener("submit", async function (event) {
+
+    event.preventDefault();
+
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+
+    formMessage.style.display = "none";
+
+    const formData = new FormData(customOrderForm);
+
+    console.log("Sending CUSTOMIZED order to FastAPI...");
+
+    try {
+
+        const response = await fetch(
+            "http://127.0.0.1:8000/orders",
+            {
+                method: "POST",
+                body: formData
+            }
+        );
+
+        const text = await response.text();
+
+        let data;
+
+        try {
+            data = JSON.parse(text);
+        } catch {
+            data = { message: text };
+        }
+
+        console.log("FastAPI response:", response.status, data);
+
+        if (!response.ok) {
+            throw new Error(
+                data.detail || data.message || "Order could not be submitted."
+            );
+        }
+
+        formMessage.style.display = "block";
+        formMessage.style.color = "#4f9870";
+        formMessage.textContent =
+            "Your custom order has been received! We'll contact you on WhatsApp with your quotation.";
+
+        customOrderForm.reset();
+
+    } catch (error) {
+
+        console.error("CUSTOMIZED ORDER ERROR:", error);
+
+        formMessage.style.display = "block";
+        formMessage.style.color = "#c86666";
+        formMessage.textContent =
+            "Unable to send your order. Please make sure the FastAPI backend is running and try again.";
+
+    } finally {
+
+        submitButton.disabled = false;
+        submitButton.textContent = "Request a Quote →";
+
+    }
+
+});
+
+</script>
+
+</body>
+
+</html>
